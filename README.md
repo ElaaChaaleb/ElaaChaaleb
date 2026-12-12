@@ -65,11 +65,7 @@ Personal finance management application developed using Object-Oriented Programm
 
 **Technologies:** Java, JavaFX, Maven, OOP
 
-### 5. Supply Chain Data Visualization
 
-Data analysis and profitability monitoring project using the DataCo Smart Supply Chain dataset, with a focus on business performance and operational insights.
-
-**Technologies:** Power BI, DAX, Data Modeling, Excel
 
 ## 🎓 Education
 
