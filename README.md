@@ -1,4 +1,3 @@
-
 # Hi, I'm Elaa Chaaleb 👋
 
 ### Business Analytics Student | Data Analytics & Business Intelligence
@@ -16,6 +15,7 @@ My work combines business understanding, analytical thinking, and technical skil
 - 🎓 Business Analytics major with an Information Technology minor.
 - 📊 Interested in Data Analytics, Business Intelligence, and Business Analysis.
 - 💡 Passionate about data visualization, performance monitoring, and digital transformation.
+- 🔐 Interested in Information Security and image steganography.
 - 🚀 Continuously developing my technical and analytical skills.
 - 📍 Based in Tunis, Tunisia.
 
@@ -33,27 +33,40 @@ My work combines business understanding, analytical thinking, and technical skil
 **Software & Web Development**
 - Java, JavaFX, OOP, Maven, HTML, CSS, JavaScript, REST APIs, JSON
 
+**Information Security**
+- Image Steganography, Image Processing, Information Hiding
+
 **Tools**
 - Excel, Git, GitHub, VS Code, Postman
 
 ## 📂 Featured Projects
 
 ### 1. Swiver Insight – Business Intelligence
-Business Intelligence dashboard for SME performance monitoring, focusing on revenue, profitability, customer performance, and financial KPIs.
+
+Business Intelligence solution for SME performance monitoring, focusing on revenue, profitability, customer performance, and financial KPIs.
 
 **Technologies:** Power BI, DAX, Python, Pandas
 
-### 2. Sentiment Analysis – Customer Reviews
+### 2. Image Steganography & Security
+
+Academic security project exploring image steganography and information hiding through digital images, combining concepts from information security and image processing.
+
+**Focus Areas:** Information Security, Image Steganography, Image Processing
+
+### 3. Sentiment Analysis – Customer Reviews
+
 Natural Language Processing project exploring customer reviews and sentiment classification using machine learning techniques.
 
 **Technologies:** Python, NLP, TF-IDF, Logistic Regression, Naive Bayes
 
-### 3. SmartFinance – Java Desktop Application
+### 4. SmartFinance – Java Desktop Application
+
 Personal finance management application developed using Object-Oriented Programming principles.
 
 **Technologies:** Java, JavaFX, Maven, OOP
 
-### 4. Supply Chain Data Visualization
+### 5. Supply Chain Data Visualization
+
 Data analysis and profitability monitoring project using the DataCo Smart Supply Chain dataset, with a focus on business performance and operational insights.
 
 **Technologies:** Power BI, DAX, Data Modeling, Excel
