@@ -1,16 +1,78 @@
-## Hi there 👋
 
-<!--
-**ElaaChaaleb/ElaaChaaleb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Elaa Chaaleb 👋
 
-Here are some ideas to get you started:
+### Business Analytics Student | Data Analytics & Business Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Final-year Business Analytics student at **Tunis Business School**, with a minor in Information Technology.
+
+I am interested in transforming data into meaningful business insights through analytics, business intelligence, and technology.
+
+My work combines business understanding, analytical thinking, and technical skills to solve problems and support data-driven decision-making.
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Business Analytics major with an Information Technology minor.
+- 📊 Interested in Data Analytics, Business Intelligence, and Business Analysis.
+- 💡 Passionate about data visualization, performance monitoring, and digital transformation.
+- 🚀 Continuously developing my technical and analytical skills.
+- 📍 Based in Tunis, Tunisia.
+
+## 🛠️ Technical Skills
+
+**Data Analytics & Business Intelligence**
+- Power BI, DAX, KPI Monitoring, Data Visualization, Dashboard Development
+
+**Programming & Data Management**
+- Python, Pandas, SQL, Data Cleaning, Exploratory Data Analysis
+
+**Data Science & Machine Learning**
+- NLP, TF-IDF, Sentiment Analysis, Logistic Regression, Naive Bayes, Clustering
+
+**Software & Web Development**
+- Java, JavaFX, OOP, Maven, HTML, CSS, JavaScript, REST APIs, JSON
+
+**Tools**
+- Excel, Git, GitHub, VS Code, Postman
+
+## 📂 Featured Projects
+
+### 1. Swiver Insight – Business Intelligence
+Business Intelligence dashboard for SME performance monitoring, focusing on revenue, profitability, customer performance, and financial KPIs.
+
+**Technologies:** Power BI, DAX, Python, Pandas
+
+### 2. Sentiment Analysis – Customer Reviews
+Natural Language Processing project exploring customer reviews and sentiment classification using machine learning techniques.
+
+**Technologies:** Python, NLP, TF-IDF, Logistic Regression, Naive Bayes
+
+### 3. SmartFinance – Java Desktop Application
+Personal finance management application developed using Object-Oriented Programming principles.
+
+**Technologies:** Java, JavaFX, Maven, OOP
+
+### 4. Supply Chain Data Visualization
+Data analysis and profitability monitoring project using the DataCo Smart Supply Chain dataset, with a focus on business performance and operational insights.
+
+**Technologies:** Power BI, DAX, Data Modeling, Excel
+
+## 🎓 Education
+
+**Tunis Business School (TBS)**  
+Business Analytics Major | Information Technology Minor
+
+## 📜 Certifications
+
+- Business Analytics – LinkedIn Learning / PMI
+- Data Science & Analytics – HP LIFE
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: [Elaa Chaaleb](https://www.linkedin.com/in/elaa-chaaleb-789141303/)
+- 📧 Email: ala.chaaleb@gmail.com
+
+---
+
+*Always learning, building, and turning data into insights.*
